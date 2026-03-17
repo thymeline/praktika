@@ -1,0 +1,12 @@
+2026-03-17 10:06:02 | google.com | OK | 138ms
+2026-03-17 10:06:03 | telegram.com | OK | 150ms
+2026-03-17 10:06:05 | 192.168.1.1 | Timeout | 0ms
+2026-03-17 10:06:05 | localhost | Timeout | 0ms
+2026-03-17 10:06:05 | yandex.ru | OK | 55ms
+2026-03-17 10:06:07 | 8.8.8.8 | Timeout | 0ms
+2026-03-17 10:06:38 | google.com | OK | 180ms
+2026-03-17 10:06:38 | telegram.com | OK | 151ms
+2026-03-17 10:06:40 | 192.168.1.1 | Timeout | 0ms
+2026-03-17 10:06:40 | localhost | Timeout | 0ms
+2026-03-17 10:06:41 | yandex.ru | OK | 58ms
+2026-03-17 10:06:43 | 8.8.8.8 | Timeout | 0ms
